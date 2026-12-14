@@ -58,15 +58,15 @@ jobs:
 
       - name: Build Linux AppImage
         if: matrix.platform == 'linux'
-        run: npm run package:linux
+        run: npm run package:linux -- --publish never
 
       - name: Build Windows NSIS & Portable
         if: matrix.platform == 'win'
-        run: npm run package:win
+        run: npm run package:win -- --publish never
 
       - name: Build macOS DMG & ZIP
         if: matrix.platform == 'mac'
-        run: npm run package:mac
+        run: npm run package:mac -- --publish never
 
       - name: Upload assets to GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
