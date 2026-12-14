@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-electron/
+release/
+.runtime/
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/data/
+*.pyc
+.DS_Store
+Thumbs.db
