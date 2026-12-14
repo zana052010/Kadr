@@ -12,7 +12,8 @@
     "start": "npm run build && electron .",
     "typecheck": "tsc --noEmit",
     "package:linux": "npm run build && electron-builder --linux AppImage",
-    "package:win": "npm run build && electron-builder --win nsis portable"
+    "package:win": "npm run build && electron-builder --win nsis portable",
+    "package:mac": "npm run build && electron-builder --mac dmg zip"
   },
   "dependencies": {
     "@fontsource/inter": "^5.1.1",
@@ -101,6 +102,11 @@
     "win": {
       "icon": "build/icon.png",
       "target": ["nsis", "portable"]
+    },
+    "mac": {
+      "icon": "build/icon.png",
+      "category": "public.app-category.video",
+      "target": ["dmg", "zip"]
     }
   }
 }
